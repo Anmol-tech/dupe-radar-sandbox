@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Anmol-tech/dupe-radar@main
+      - uses: Anmol-tech/dupe-radar@v1
         with:
           mode: both
           # Remove the next three lines for rules only (no key, no AI).
